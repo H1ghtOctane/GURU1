@@ -12,6 +12,7 @@ public class Main {
 
     private static String tata() {
         System.out.println("safsafas");
+            System.out.println("gdfgdfgfdhhhhhhhhhhh");
         return "safsafas";
     }
     }
